@@ -73,13 +73,6 @@ Previously, I worked as a Full Stack Developer (AI Integration) at Hashloops Tec
 - Open to remote full-stack roles and freelance product builds
 - Ask me about building web, mobile and AI-integrated products end to end
 
-## GitHub stats
-
-<p align="center">
-  <img alt="Jawad Ullah GitHub stats" src="https://github-readme-stats.vercel.app/api?username=jawadullah-dev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jawadullah-dev&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
 ## Work with me
 
 I'm open to remote full-stack roles and freelance product builds.
