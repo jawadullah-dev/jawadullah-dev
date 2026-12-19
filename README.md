@@ -8,6 +8,10 @@
   <a href="https://www.ronaqstores.com/en">Ronaq Stores</a> ·
   <a href="https://www.instagram.com/jawadullah.dev/">Instagram</a> ·
   <a href="https://www.youtube.com/@jawadullah-dev">YouTube</a> ·
+  <a href="https://www.producthunt.com/products/ronaq-stores">Product Hunt</a> · 
+  <a href="https://www.indiehackers.com/jawadullah">Indie Hackers</a> ·  
+  <a href="https://www.fiverr.com/jawad__ullah">Fiverr</a> · 
+  <a href="https://www.upwork.com/freelancers/~016f02aff2ee57bc70">Upwork</a> · 
   <a href="mailto:thecyberjawad@gmail.com">Email</a> ·
   <a href="https://wa.me/923029825213">WhatsApp</a>
 </p>
@@ -20,7 +24,7 @@
 
 I'm **Jawad Ullah**, a full-stack engineer with 4.5 years of experience (Jan 2022 – Sep 2026) building production web, mobile and AI-integrated products end to end — from database and API design to the interface people actually use.
 
-I'm currently building **[Ronaq Stores](https://www.ronaqstores.com/en)**, a marketplace that helps local shops in Khyber Pakhtunkhwa sell phones and accessories online, with city, brand and model browsing, PTA status and WhatsApp ordering in English, Urdu, Pashto and Roman Urdu.
+I'm currently building **[Ronaq Stores](https://www.ronaqstores.com/en)**, a marketplace that helps local shops in Khyber Pakhtunkhwa sell phones online, with city, brand and model browsing, PTA status and WhatsApp ordering in English, Urdu, Pashto and Roman Urdu.
 
 Previously, I worked as a Full Stack Developer (AI Integration) at Hashloops Technologies. My production work has served clients and users in Pakistan, Saudi Arabia, Uzbekistan and Germany.
 
@@ -28,7 +32,7 @@ Previously, I worked as a Full Stack Developer (AI Integration) at Hashloops Tec
 
 | Project | What it is |
 |---|---|
-| [Ronaq Stores](https://www.ronaqstores.com/en) | Marketplace for phones and accessories from local KPK shops — multilingual storefront, admin panel and WhatsApp ordering |
+| [Ronaq Stores](https://www.ronaqstores.com/en) | Marketplace for phones from local KPK shops — multilingual storefront, admin panel and WhatsApp ordering |
 | [SalesByt](https://platform.salesbyt.com) | Field tracking and B2B CRM with live map dashboards (English / Arabic) |
 | [Egasi](https://egasi.uz) | Online classifieds marketplace for Uzbekistan — web and mobile |
 | [Shift Management System](https://shift-management-auth.vercel.app) | Enterprise shift scheduling for a German rail operator (German / English) |
